@@ -57,15 +57,14 @@ pip install -r requirements.txt
 ### Running the Project
 Open `final_project.ipynb` in:
 - VS Code
-- jupyter notebook
+- Jupyter Notebook
 </details>
 
 ## Project Summary
 
 ### Data Preprocessing
 - Lowercasing
-- URL removal
-- Punctuation and digit removal
+- URL, punctuation, and digit removal
 - Stopword removal
 - Lemmatization
 - Emoji conversion
@@ -91,13 +90,13 @@ Evaluation metric: Weighted F1-Score is the primary metric used for comparison.
 | GloVe + LR             | 0.54 | 0.32 | 0.40 | 0.78 | 0.89 | 0.83  | 0.71 | 0.74 | 0.72 |
 | GloVe + SVM            | 0.64 | 0.34 | 0.45 | 0.79 | 0.93 | 0.85  | 0.75 | 0.77 | 0.74 |
 | GloVe + XGBoost        | 0.59 | 0.35 | 0.44 | 0.79 | 0.91 | 0.84  | 0.73 | 0.76 | 0.73 |
-*Legend*:
-- **S** = Sexist, **NS** = Non-Sexist, **P** = Precision, **R** = Recall, **F1** = F1-Score, **W** = Weighted
+
+*Legend*: **S** = Sexist, **NS** = Non-Sexist, **P** = Precision, **R** = Recall, **F1** = F1-Score, **W** = Weighted
 
 ## Key Insights
 TF-IDF consistently outperformed GloVe embeddings across all models, likely due to:
 - Limited dataset size (5k samples), which reduces the benefits of dense embeddings.
-- Sexism detection relies on explicit lexical patterns (e.g. slang, phrases), which TF-IDF captures more directly.
+- Sexism detection relies on explicit lexical patterns (e.g. slang, offensive phrases), which TF-IDF captures more directly.
 
 Best Overall Performance
 - **Feature Method**: TF-IDF
